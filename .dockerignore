@@ -1,0 +1,26 @@
+*.tf*
+*.md
+*.env
+docker*
+Dockerfile
+.terraform*
+# Keep .devcontainer/ in the build context — the image COPYs shell/prompt.sh from there.
+# Without this exception, ".*" hides the whole directory and docker build fails on COPY.
+.*
+!.devcontainer/
+!.devcontainer/**
+
+config/
+chainsaw_jugglers/node_modules/
+
+# Credentials. After the .devcontainer exception so a key there still stays out.
+# *.tf* already drops tfvars. .* already drops a root .env; repeat it here so
+# .devcontainer/.env is not pulled back in.
+.env
+.env.*
+samplecode3.json
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*serviceaccount*.json

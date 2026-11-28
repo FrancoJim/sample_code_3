@@ -1,0 +1,42 @@
+
+.claude/
+
+*.tfstate
+.terraform/
+.terraform.tfstate*
+terraform.tfstate*
+ssh/
+config/
+
+*.log
+node_modules/
+.DS_Store
+*.pyc
+*.class
+dist/
+*.o
+*.swp
+*.swo
+*.swn
+*.bak
+# Local virtualenv / test output
+.venv/
+coverage/
+
+# Secrets and local credentials. example.env stays tracked as the template.
+.env
+.env.*
+*.pem
+*.key
+samplecode3.json
+*credentials*.json
+*service-account*.json
+*serviceaccount*.json
+
+# Terraform local values and overrides. The lock file stays tracked.
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json

@@ -1,0 +1,24 @@
+{
+  "name": "sample_code_3",
+  "version": "1.0.0",
+  "description": "Express site for a fictional chainsaw juggling school (deployment demo)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "docker"
+  ],
+  "author": "Kevin Lang",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
